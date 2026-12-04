@@ -1,228 +1,167 @@
 #!/usr/bin/env python3
-"""Gera o site estático em site/ a partir de src/site.json e src/projects.json.
+"""Gera o site em site/ a partir de src/projects.json + src/templates/.
 
-Uso:  python3 src/build.py
-Imagens: se o arquivo já foi baixado para site/assets/img/ (por src/fetch_assets.py),
-usa a cópia local; senão, usa a URL original.
+O HTML gerado é o mesmo do site original no Webflow (mesmas classes, scripts e animações),
+só que com todos os arquivos servidos pelo próprio site.
+
+Uso: python3 src/build.py
 """
-import html
 import json
 import os
+import re
 import shutil
 from urllib.parse import unquote, urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
+TPL = os.path.join(SRC, "templates")
 OUT = os.path.join(ROOT, "site")
-IMG_DIR = os.path.join(OUT, "assets", "img")
+SITE_URL = "https://gabrielpadilha.com"
 
-SITE = json.load(open(os.path.join(SRC, "site.json"), encoding="utf-8"))
 PROJECTS = json.load(open(os.path.join(SRC, "projects.json"), encoding="utf-8"))
+BY_SLUG = {p["slug"]: p for p in PROJECTS}
 
-e = html.escape
+TEXT_NODE = {
+    "overview": "1770cbf2-ff36-47ad-f4a2-37a6c783e8e3",
+    "1": "274aadd8-7f42-89b4-571b-e6bd1f6a5143",
+    "2": "2adafac8-bf4e-003b-22ac-946d8b92c569",
+    "3": "40a175ae-34be-e04b-db5e-6195f852d841",
+    "4": "3ce09818-9211-9b3b-f5f7-f062e143cca3",
+}
+TRANSFORM = ";".join(
+    f"{p}transform:translate3d(0, 2rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
+    for p in ("-webkit-", "-moz-", "-ms-", "")
+)
+EMPTY = '<div class="w-dyn-hide w-dyn-empty"><div>No items found.</div></div>'
 
 
-def local_name(url):
-    return unquote(os.path.basename(urlparse(url).path))
+def esc(text):
+    """Mesmo escape que o Webflow usa."""
+    return (
+        text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        .replace('"', "&quot;").replace("'", "&#x27;")
+    )
 
 
 def img(url, root):
-    """Caminho da imagem relativo à página (local se baixada, remoto se não)."""
-    if not url:
-        return ""
-    name = local_name(url)
-    if os.path.exists(os.path.join(IMG_DIR, name)):
-        return root + "assets/img/" + name
+    """Imagem do Webflow -> arquivo local (baixado pela Action para site/assets/img/)."""
+    if url.startswith("http"):
+        return f"{root}assets/img/{unquote(os.path.basename(urlparse(url).path))}"
     return url
 
 
-def video(v):
-    if v["provider"] == "youtube":
-        src = f"https://www.youtube-nocookie.com/embed/{v['id']}?rel=0"
-    else:
-        src = f"https://player.vimeo.com/video/{v['id']}?title=0&byline=0&portrait=0&dnt=1"
+def abs_img(url):
+    return SITE_URL + "/" + img(url, "")
+
+
+def tpl(name):
+    return open(os.path.join(TPL, name), encoding="utf-8").read()
+
+
+def fill(text, values):
+    for k, v in values.items():
+        text = text.replace("{{" + k + "}}", v)
+    return text
+
+
+# ---------- blocos ----------
+
+def list_item(p, root, cls):
     return (
-        f'<div class="video"><iframe src="{e(src)}" loading="lazy" '
-        'allow="autoplay; fullscreen; picture-in-picture; encrypted-media" '
-        'allowfullscreen title="Video"></iframe></div>'
+        f'<div role="listitem" class="{cls} w-dyn-item"><a aria-label="project-link" '
+        f'href="{root}projects/{p["slug"]}/" class="project-item w-inline-block">'
+        f'<div class="project-item-image-wrap"><img src="{img(p["thumbnail"], root)}" loading="lazy" alt="" '
+        f'class="project-item-image"/></div><div class="project-item-details-wrap">'
+        f'<div class="text-size-large">{esc(p["name"])}</div><div class="text-style-muted"><div>'
+        f'{esc(p["services"])}</div></div></div></a></div>'
     )
 
 
-def page(title, description, root, body, body_class="", og_image=None, path=""):
-    og = img(og_image or SITE["images"]["og"], "")
-    if not og.startswith("http"):
-        og = SITE["url"] + "/" + og
-    canonical = SITE["url"] + "/" + path
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title>
-<meta name="description" content="{e(description)}">
-<link rel="canonical" href="{e(canonical)}">
-<meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(description)}">
-<meta property="og:image" content="{e(og)}">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{img(SITE['images']['webclip'], root)}">
-<link rel="apple-touch-icon" href="{img(SITE['images']['webclip'], root)}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Inter:opsz,wght@14..32,400;14..32,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}assets/style.css">
-</head>
-<body class="{body_class}">
-<nav class="nav"><a href="{root}about/">About</a><a href="{root}#work">Work</a></nav>
-{body}
-<footer class="footer">
-  <a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a>
-  <a href="#top" class="to-top">↑ Back to top</a>
-</footer>
-<script src="{root}assets/main.js"></script>
-</body>
-</html>
-"""
+def video(b):
+    e = b.get("embed")
+    if not e:  # vídeo novo: {"type": "video", "provider": "youtube"|"vimeo", "id": "..."}
+        if b["provider"] == "youtube":
+            src = f"https://www.youtube.com/embed/{b['id']}?rel=0"
+        else:
+            src = f"https://player.vimeo.com/video/{b['id']}?title=0&byline=0&portrait=0"
+        e = {"id": None, "padding": "56.25%", "src": src, "width": "1920", "height": "1080",
+             "title": "Video", "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"}
+    id_attr = f' id="{e["id"]}"' if e.get("id") else ""
+    return (
+        f'<div{id_attr} style="padding-top:{e["padding"]}" class="w-video w-embed">'
+        f'<iframe class="embedly-embed" src="{e["src"]}" width="{e["width"]}" height="{e["height"]}" '
+        f'scrolling="no" title="{e["title"]}" frameborder="0" allow="{e["allow"]}" allowfullscreen="true">'
+        f"</iframe></div>"
+    )
 
 
-def bg(url, root, cls="bg"):
-    return f'<div class="{cls}" style="background-image:url(\'{img(url, root)}\')" aria-hidden="true"></div>'
+def text_block(b):
+    slot = b.get("slot", "1")
+    node = TEXT_NODE.get(slot, TEXT_NODE["1"])
+    node = ("_" + node) if node[0].isdigit() else node
+    label = "OVERVIEW" if slot == "overview" else ""
+    return (
+        f'<div class="container"><div class="paragraph-12px medium"><br/>{label}</div>'
+        f'<div class="project-overview"><div class="po-content"><div class="po-wrapper"></div></div>'
+        f'<div id="w-node-{node}-9b655e35"><div class="text-block-4">{esc(b.get("title", ""))}</div></div>'
+        f'<div><div></div></div><div><div class="text-block-5">{esc(b.get("copy", ""))}</div></div></div></div>'
+    )
 
 
-def project_list_item(p, root):
-    return f"""<a class="work-item" href="{root}projects/{p['slug']}/">
-  <img class="work-thumb" src="{img(p['thumbnail'], root)}" alt="" loading="lazy">
-  <span class="work-text"><span class="work-title">{e(p['name'])}</span>
-  <span class="work-services">{e(p['services'])}</span></span>
-</a>"""
+def gallery(b, root):
+    if b.get("slot", "2") == "1":  # galeria com animação de entrada
+        items = "".join(
+            f'<div data-w-id="0a61a3dc-7286-959b-4b5c-90f9287b262a" style="{TRANSFORM};opacity:0" role="listitem" '
+            f'class="project-cms-gallery-item w-dyn-item w-dyn-repeater-item"><img src="{img(u, root)}" '
+            f'loading="lazy" data-w-id="a089895e-a2ad-1fca-03b5-9f00258e5fc0" alt=""/></div>'
+            for u in b["images"]
+        )
+        return (
+            f'<div class="project-cms-gallery-list-wrapper w-dyn-list"><div role="list" '
+            f'class="project-cms-gallery-list w-dyn-items">{items}</div>{EMPTY}</div>'
+        )
+    items = "".join(
+        f'<div role="listitem" class="w-dyn-item w-dyn-repeater-item"><img src="{img(u, root)}" '
+        f'loading="lazy" alt=""/></div>'
+        for u in b["images"]
+    )
+    return f'<div class="w-dyn-list"><div role="list" class="w-dyn-items">{items}</div>{EMPTY}</div>'
 
+
+# ---------- páginas ----------
 
 def build_home():
-    root = ""
-    items = "\n".join(project_list_item(p, root) for p in PROJECTS)
-    body = f"""<header class="hero" id="top">
-  <img class="hero-photo" src="{img(SITE['images']['hero'], root)}" alt="{e(SITE['name'])}">
-  <div class="hero-bottom">
-    <h1 class="hero-role">{e(SITE['role_line_1'])}<br>{e(SITE['role_line_2'])}</h1>
-    <img class="hero-logo" src="{img(SITE['images']['logo'], root)}" alt="{e(SITE['name'])}">
-  </div>
-</header>
-{bg(SITE['images']['hero'], root)}
-<main class="work" id="work">
-  <div class="work-list">
-{items}
-  </div>
-</main>"""
-    return page(SITE["seo"]["home_title"], SITE["seo"]["home_description"], root, body, "home")
+    root = "./"
+    items = "".join(list_item(p, root, "home-projects-list-item") for p in PROJECTS)
+    return fill(tpl("home.html"), {"project_items": items, "root": root})
 
 
-def build_about():
-    root = "../"
-    a = SITE["about"]
-    bio = "\n".join(f"<p>{e(t)}</p>" for t in a["bio"])
-    exp = "\n".join(
-        f'<li><span class="exp-years">{e(y)}</span><span>{e(r)}</span></li>' for y, r in a["experience"]
-    )
-
-    def groups(gs):
-        return "\n".join(
-            f'<div class="award-group"><h3 class="label">{e(g["title"])}</h3>'
-            + "".join(f"<p>{e(i)}</p>" for i in g["items"])
-            + "</div>"
-            for g in gs
-        )
-
-    c = a["contact"]
-    emails = "".join(f'<a href="mailto:{e(m)}">{e(m)}</a>' for m in c["emails"])
-    tel = "".join(ch for ch in c["phone"] if ch.isdigit() or ch == "+")
-    body = f"""{bg(SITE['images']['about'], root, 'bg bg-about')}
-<main class="about" id="top">
-  <a class="back" href="{root}#work">← Back to work</a>
-  <section class="about-bio">{bio}</section>
-  <section class="about-cols">
-    <div><h2 class="label">Experience</h2><ul class="exp">{exp}</ul></div>
-    <div><h2 class="label">Awards &amp; Recognition</h2>{groups(a['awards'])}
-      <h2 class="label jury">Jury</h2>{groups(a['jury'])}</div>
-  </section>
-  <section class="contact">
-    <h2 class="label">Hit me up</h2>
-    <div class="contact-big">{emails}<a href="tel:{tel}">{e(c['phone'])}</a></div>
-    <a class="linkedin" href="{e(c['linkedin'])}" target="_blank" rel="noopener">LinkedIn →</a>
-  </section>
-</main>"""
-    return page(SITE["seo"]["about_title"], SITE["seo"]["about_description"], root, body, "about-page", path="about/")
-
-
-def text_block(title, copy):
-    return f"""<section class="text-block">
-  <div class="text-big">{e(title)}</div>
-  <div class="text-small">{e(copy)}</div>
-</section>"""
-
-
-def build_project(i, p):
+def build_project(p):
     root = "../../"
-    blocks = []
+    parts = []
     for b in p["blocks"]:
         if b["type"] == "video":
-            blocks.append(video(b))
+            parts.append(video(b))
         elif b["type"] == "text":
-            blocks.append(text_block(b["title"], b["copy"]))
+            parts.append(text_block(b))
         elif b["type"] == "gallery":
-            blocks.append(
-                '<div class="gallery">'
-                + "".join(f'<img src="{img(u, root)}" alt="" loading="lazy">' for u in b["images"])
-                + "</div>"
-            )
-    others = [PROJECTS[(i + k) % len(PROJECTS)] for k in (1, 2)]
-    other_html = "\n".join(project_list_item(o, root) for o in others)
-    overview = ""
-    if p["overview_title"] or p["overview_copy"]:
-        overview = '<div class="label overview-label">Overview</div>' + text_block(
-            p["overview_title"], p["overview_copy"]
-        )
-    body = f"""{bg(SITE['images']['hero'], root)}
-<main class="project" id="top">
-  <a class="back" href="{root}#work">← Back to work</a>
-  <h1 class="project-title">{e(p['name'])}</h1>
-  <div class="project-meta">
-    <div><div class="label">Project name</div><div>{e(p['name'])}</div></div>
-    <div class="right"><div class="label">Client</div><div>{e(p['client'])}</div></div>
-  </div>
-  {video(p['main_video']) if p['main_video'] else ''}
-  {overview}
-  {''.join(blocks)}
-  <section class="other">
-    <h2 class="other-title">Other Work</h2>
-    <div class="work-list">{other_html}</div>
-  </section>
-</main>"""
-    return page(
-        f"{p['name']} — {SITE['name']}",
-        p["description"],
-        root,
-        body,
-        "project-page",
-        og_image=p["thumbnail"],
-        path=f"projects/{p['slug']}/",
-    )
-
-
-def build_404():
-    root = "/"
-    body = f"""{bg(SITE['images']['hero'], root)}
-<main class="notfound" id="top">
-  <h1 class="project-title">Page not found</h1>
-  <p>This page doesn't exist. But plenty of others do — <a href="/#work">start from the work</a>.</p>
-</main>"""
-    return page(
-        "Page Not Found — Gabriel Padilha",
-        "This page doesn't exist. But plenty of others do — start from the work.",
-        root,
-        body,
-        "notfound-page",
-    )
+            parts.append(gallery(b, root))
+    others = p.get("other_work") or []
+    if not others:
+        i = PROJECTS.index(p)
+        others = [PROJECTS[(i + k) % len(PROJECTS)]["slug"] for k in (1, 2)]
+    other = "".join(list_item(BY_SLUG[s], root, "projects-cms-list-item") for s in others if s in BY_SLUG)
+    return fill(tpl("project.html"), {
+        "slug": p["slug"],
+        "name_html": esc(p["name"]),
+        "name_attr": esc(p["name"]),
+        "client_html": esc(p["client"]),
+        "description_attr": esc(p.get("description", "")),
+        "og_image": abs_img(p.get("og_image") or p["thumbnail"]),
+        "blocks": "".join(parts),
+        "other_work": other,
+        "root": root,
+    })
 
 
 def write(rel, content):
@@ -233,14 +172,31 @@ def write(rel, content):
 
 
 def main():
-    os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
-    for name in os.listdir(os.path.join(SRC, "static")):
-        shutil.copy(os.path.join(SRC, "static", name), os.path.join(OUT, "assets", name))
+    # páginas antigas desta pasta (de versões anteriores do gerador) saem; imagens ficam
+    for name in os.listdir(OUT) if os.path.isdir(OUT) else []:
+        if name != "assets":
+            path = os.path.join(OUT, name)
+            shutil.rmtree(path) if os.path.isdir(path) else os.remove(path)
+    wf = os.path.join(OUT, "assets", "wf")
+    os.makedirs(wf, exist_ok=True)
+    for name in os.listdir(os.path.join(SRC, "static", "wf")):
+        src = os.path.join(SRC, "static", "wf", name)
+        if name == "portfolio.template.js":
+            order = json.dumps([p["name"] for p in PROJECTS], ensure_ascii=True)
+            js = open(src, encoding="utf-8").read().replace("{{project_order}}", order)
+            write("assets/wf/portfoliojs-53.0.0.js", js)
+        else:
+            shutil.copy(src, os.path.join(wf, name))
+    for old in ("style.css", "main.js"):
+        p = os.path.join(OUT, "assets", old)
+        if os.path.exists(p):
+            os.remove(p)
+
     write("index.html", build_home())
-    write("about/index.html", build_about())
-    for i, p in enumerate(PROJECTS):
-        write(f"projects/{p['slug']}/index.html", build_project(i, p))
-    write("404.html", build_404())
+    write("about/index.html", fill(tpl("about.html"), {"root": "../"}))
+    write("404.html", fill(tpl("404.html"), {"root": "/"}))
+    for p in PROJECTS:
+        write(f"projects/{p['slug']}/index.html", build_project(p))
     write(".nojekyll", "")
     print(f"ok: {len(PROJECTS)} projetos")
 

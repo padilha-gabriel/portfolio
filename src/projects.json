@@ -4,32 +4,68 @@
     "name": "Skol Zero Zero",
     "client": "Skol / AB InBev",
     "services": "Creative Direction",
-    "year": "2026",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a906d088b444bf53671831a_skolzerozero.gif",
     "description": "Skol launched the first Zero Alcohol, Zero Sugar beer in Brazil — and made wellness fun again.",
-    "main_video": {
-      "type": "video",
-      "provider": "youtube",
-      "id": "v8EnxvlPaCk"
-    },
-    "overview_title": "Skol launched the first Zero Alcohol, Zero Sugar beer in Brazil. And made wellness fun again.",
-    "overview_copy": "For those who care about their health but don't wanna give up the fun — Skol Zero Zero proved that you don't have to choose.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a906d088b444bf53671831a_skolzerozero.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a906d088b444bf53671831a_skolzerozero.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "GWsz9lcZg-Q"
+        "embed": {
+          "id": null,
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2Fv8EnxvlPaCk%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dv8EnxvlPaCk&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fv8EnxvlPaCk%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "Skol launched the first Zero Alcohol, Zero Sugar beer in Brazil. And made wellness fun again.",
+        "copy": "For those who care about their health but don't wanna give up the fun — Skol Zero Zero proved that you don't have to choose."
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "jIjKk0EiY54"
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=GWsz9lcZg-Q",
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FGWsz9lcZg-Q%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGWsz9lcZg-Q&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGWsz9lcZg-Q%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "xzHm_aJr51w"
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=jIjKk0EiY54",
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FjIjKk0EiY54%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DjIjKk0EiY54&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjIjKk0EiY54%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=xzHm_aJr51w",
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FxzHm_aJr51w%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxzHm_aJr51w&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxzHm_aJr51w%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
       }
+    ],
+    "other_work": [
+      "microphone-of-truth",
+      "from-zero-to-ze"
     ]
   },
   {
@@ -37,34 +73,61 @@
     "name": "Spaten Fight Night",
     "client": "Spaten / AB InBev",
     "services": "Copywriting, Creative Direction",
-    "year": "2024",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea8d18c319a51514c27e53_Apr-23-2026%2018-13-58.gif",
     "description": "Spaten brought Anderson Silva back to Brazil for one last fight — and made the whole country talk about combat sports again.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "1185999618"
-    },
-    "overview_title": "Since there were no cool Martial Arts events to sponsor, Spaten decided to make its own.",
-    "overview_copy": "Spaten Fight Night brought to the table not only a new and serious fighting event, but also brought Silva vs Sonnen, one of the most historic MMA rivalries, to headline its opening night.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea8d18c319a51514c27e53_Apr-23-2026%2018-13-58.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea8d18c319a51514c27e53_Apr-23-2026%2018-13-58.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "1040111150"
-      },
-      {
-        "type": "video",
-        "provider": "vimeo",
-        "id": "1186014580"
+        "embed": {
+          "id": null,
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1185999618%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1185999618&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2149586144-e32994a73fa54922d31aa6c15e32d8dc0fd26d758c6fa8f4caf27607490f33f0-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "overview",
+        "title": "Since there were no cool Martial Arts events to sponsor, Spaten decided to make its own.",
+        "copy": "Spaten Fight Night brought to the table not only a new and serious fighting event, but also brought Silva vs Sonnen, one of the most historic MMA rivalries, to headline its opening night."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/1040111150",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1040111150%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1040111150&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1962615689-19a92c109bef5ae847bf01dcc1de10483039c8b294f6ca73d7c4512b306d4631-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/1186014580",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1186014580%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1186014580&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2149614229-59871fa6f0bb6c4b9fcf2fb60b960270263b6dbc00487296324703ae956190d2-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "1",
         "title": "Live on Brazil's largest TV channel: a night to break records and to be remembered forever.",
         "copy": "A gala night to celebrate Boxing, with national and international stars and celebrities watching two legends firsthand."
       },
       {
         "type": "gallery",
+        "slot": "1",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9ac12819adba1c0209976_IMG_5138.jpg",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea6b98278e96b9395bdac3_foto%205.png",
@@ -75,16 +138,25 @@
       },
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "1186011377"
+        "embed": {
+          "id": "https://vimeo.com/1186011377",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1186011377%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1186011377&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2149601872-eece334aa998701876ce586bf524aa60afa0d4b66a832c277ff72b20ea3caeb0-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "2",
         "title": "Not just a Marketing Stunt: real fights, real fighters - preparing for months in advance to deliver the show.",
         "copy": "Forget influencer fighting — this was real, raw Martial Arts combat. Every fighter took the time to prepare for it as if it was the last time they would step into the ring. For some, it was."
       },
       {
         "type": "gallery",
+        "slot": "2",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea803af16288c42aec97d5_anderson%20treino%202.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea7fe7367a4fb30995e047_chael.png",
@@ -94,11 +166,13 @@
       },
       {
         "type": "text",
+        "slot": "3",
         "title": "The year is 2024, but it feels like 2012: Brazil is talking about Fighting once again.",
         "copy": "The last time that Brazilians got hyped about a professional fight was 12 years ago. But in 2024, they flooded the streets for a chance to catch a glimpse of Anderson."
       },
       {
         "type": "gallery",
+        "slot": "3",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea7ecf2f7f5fb542672423_encarada.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea8a42faa562f9cee85b66_encarada%203.png"
@@ -106,16 +180,25 @@
       },
       {
         "type": "text",
+        "slot": "4",
         "title": "Just because it's aggressive, bloody and brutal doesn't mean it can't be beautiful.",
         "copy": "Premiumness. Tradition. Design. These things live at the core of the brand — and were reflected in every aspect of the campaign."
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "a_C8j1N_hlw"
+        "embed": {
+          "id": null,
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2Fa_C8j1N_hlw%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da_C8j1N_hlw&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fa_C8j1N_hlw%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "gallery",
+        "slot": "4",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9ab1dde86c76198fb8c1d_2.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9ab1d5c0e1afd19710d85_3.png",
@@ -126,6 +209,10 @@
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ea713f2b75549741cf85ba_Spaten-0472.jpg"
         ]
       }
+    ],
+    "other_work": [
+      "skol-zero-zero",
+      "spaten-fight-night-ii"
     ]
   },
   {
@@ -133,27 +220,56 @@
     "name": "From Zero to Zé",
     "client": "Zé Delivery / AB InBev",
     "services": "Creative Direction",
-    "year": "2026",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a907a87bbecf745b01aaad0_dezeroaze.png",
     "description": "Zé Delivery, Brazil’s largest beer delivery service, can take your day from zero to Zé.",
-    "main_video": {
-      "type": "video",
-      "provider": "youtube",
-      "id": "6sso1gscqX8"
-    },
-    "overview_title": "Zé Delivery can take your day from zero to Zé.",
-    "overview_copy": "Brazil's largest beer delivery service has one superpower: turning any ordinary moment into something worth celebrating.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a907a87bbecf745b01aaad0_dezeroaze.png",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a907a87bbecf745b01aaad0_dezeroaze.png",
     "blocks": [
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "GEt3GXXXb-o"
+        "embed": {
+          "id": null,
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2F6sso1gscqX8%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6sso1gscqX8&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2F6sso1gscqX8%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "Zé Delivery can take your day from zero to Zé.",
+        "copy": "Brazil's largest beer delivery service has one superpower: turning any ordinary moment into something worth celebrating."
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "Awu5mlmK6-U"
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=GEt3GXXXb-o",
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FGEt3GXXXb-o%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DGEt3GXXXb-o&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FGEt3GXXXb-o%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=Awu5mlmK6-U",
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FAwu5mlmK6-U%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DAwu5mlmK6-U&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAwu5mlmK6-U%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
       }
+    ],
+    "other_work": [
+      "skol-zero-zero",
+      "spaten-fight-night-ii"
     ]
   },
   {
@@ -161,34 +277,61 @@
     "name": "Spaten Fight Night II",
     "client": "Spaten / AB InBev",
     "services": "Copywriting, Creative Direction",
-    "year": "2025",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7c6f55fa86de431ed0179_masters.webp",
     "description": "Spaten Fight Night returns.",
-    "main_video": {
-      "type": "video",
-      "provider": "youtube",
-      "id": "ozErHKjtAFk"
-    },
-    "overview_title": "Fans waited 27 years for this rematch. Spaten's goal was to make it happen. We kinda failed, but it was nice anyway.",
-    "overview_copy": "In its second year, Spaten Fight Night brought Wanderlei Silva and Vitor Belfort to fight again after 27 years. They never did — Vitor got injured during training. But the campaign had it all: from drones to love (?) letters.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7c6f55fa86de431ed0179_masters.webp",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7c6f55fa86de431ed0179_masters.webp",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "1158405898"
-      },
-      {
-        "type": "video",
-        "provider": "vimeo",
-        "id": "1158402625"
+        "embed": {
+          "id": null,
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FozErHKjtAFk%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DozErHKjtAFk&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FozErHKjtAFk%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "overview",
+        "title": "Fans waited 27 years for this rematch. Spaten's goal was to make it happen. We kinda failed, but it was nice anyway.",
+        "copy": "In its second year, Spaten Fight Night brought Wanderlei Silva and Vitor Belfort to fight again after 27 years. They never did — Vitor got injured during training. But the campaign had it all: from drones to love (?) letters."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/1158405898",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1158405898%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1158405898&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2112425446-d9ff6d6fb422d7c439bbf749fbe0facb7f01da61e38e5464a8d91400636d54b3-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/1158402625",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1158402625%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1158402625&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2112420429-08194793bcd47793528b3b35ad47ba7c99b46bc7618214721a4988d3a107b20b-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "1",
         "title": "If you're in Brazil, you probably know what happened. If you don't, we have a loooot of things to talk about.",
         "copy": "Spaten Fight Night is an event to celebrate martial arts & combat sports. Its first edition happened in 2024, and its goal is not to promote influencer fights, but real fights between real legendary fighters. But sometimes they go crazy... what can you do?"
       },
       {
         "type": "gallery",
+        "slot": "1",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9a6d24924ae31c4daecb0_evento2.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9a6d2668faf1d037fd155_SFG%20copy.png"
@@ -196,22 +339,26 @@
       },
       {
         "type": "text",
+        "slot": "2",
         "title": "Since they couldn't stand each other, we had to keep them separated during the promotion. And we went the extra mile.",
         "copy": "Since the two fighters were bitter rivals, we couldn't have them on the same spot. For the Open Workout sessions, we had them both training in two different heliports. They couldn't touch - but they could see each other."
       },
       {
         "type": "gallery",
+        "slot": "2",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9bc0deee194fe42075988_TREINO.png"
         ]
       },
       {
         "type": "text",
+        "slot": "3",
         "title": "Following all the rituals: intense faceoff, Faria Lima St., thousands of people, and free beer.",
         "copy": "Finally, the face-off. In one of the most crowded streets of São Paulo, the two fighters were finally face to face, surrounded by a crowd of over a thousand people thirsty for blood."
       },
       {
         "type": "gallery",
+        "slot": "3",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9afd7031d43f432f35b17_encarada1.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9afd7eb8171e7225a62cd_encarada2.png"
@@ -219,20 +366,33 @@
       },
       {
         "type": "text",
+        "slot": "4",
         "title": "One thing to cross from my bucket list: make a videogame. This is Spaten Fight Game.",
         "copy": "When Vitor Belfort injured himself, fans were frustrated: they were expecting the fight for over 27 years. That's when we jumped in to make the fight happen in the only place it could: in the server."
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "1ePxO0B_RsM"
+        "embed": {
+          "id": null,
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2F1ePxO0B_RsM%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1ePxO0B_RsM&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1ePxO0B_RsM%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "gallery",
+        "slot": "4",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e9afcb75760b95399d9af4_sfg.png"
         ]
       }
+    ],
+    "other_work": [
+      "masters-of-discomfort",
+      "spaten-fight-night"
     ]
   },
   {
@@ -240,34 +400,61 @@
     "name": "Esports World Cup Trophy",
     "client": "ESL FACEIT Group",
     "services": "Creative Direction, Concepting",
-    "year": "2024",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784471650383d065121de_ewc.jpg",
     "description": "A first-of-its-kind Trophy System for the inaugural Esports World Cup — 8 weeks, 20+ games, and one sadistic twist.",
-    "main_video": {
-      "type": "video",
-      "provider": "youtube",
-      "id": "K0n92HzxZsQ"
-    },
-    "overview_title": "The very first edition of a tournament lacks history and lore. We created a unique and brutal trophy system to change that from day one.",
-    "overview_copy": "For Esports World Cup, a 2-month-long tournament in Saudi Arabia, we developed a Trophy System unlike any other. Every team got a Key — something that would either complete the trophy at the end of the competition or be crushed by their opponents if they faced elimination.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784471650383d065121de_ewc.jpg",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784471650383d065121de_ewc.jpg",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "1186335497"
-      },
-      {
-        "type": "video",
-        "provider": "youtube",
-        "id": "ZwSb0BWXQ-Q"
+        "embed": {
+          "id": null,
+          "padding": "56.17021276595745%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FK0n92HzxZsQ%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DK0n92HzxZsQ&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FK0n92HzxZsQ%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "940",
+          "height": "528",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "overview",
+        "title": "The very first edition of a tournament lacks history and lore. We created a unique and brutal trophy system to change that from day one.",
+        "copy": "For Esports World Cup, a 2-month-long tournament in Saudi Arabia, we developed a Trophy System unlike any other. Every team got a Key — something that would either complete the trophy at the end of the competition or be crushed by their opponents if they faced elimination."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/1186335497",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1186335497%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1186335497&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2150018133-e814ba3718bd46a1457ca679470255ad5d5e956da924b7ff29b14488b9308fd2-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=ZwSb0BWXQ-Q",
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FZwSb0BWXQ-Q%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZwSb0BWXQ-Q&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FZwSb0BWXQ-Q%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "1",
         "title": "This is a new esports ritual: staying glued to the screen after the games to see players crushing dreams - literally.",
         "copy": "At first, we wanted to have a foundry to melt the Keys on stage — but production said it was impossible and too dangerous. Cowards. We decided then to go with a Hydraulic Press and give players the chance to operate it."
       },
       {
         "type": "gallery",
+        "slot": "1",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb86927700483167ff62c9_BROKEN%20KEYS%201.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb943fa5f235f0da465f30_HYDRAULIC%20copy2.jpg",
@@ -277,16 +464,25 @@
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "-2yNCFOXtzs"
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=-2yNCFOXtzs",
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2F-2yNCFOXtzs%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D-2yNCFOXtzs&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-2yNCFOXtzs%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "2",
         "title": "And if you're wondering if players liked it: these are their faces whenever they interacted with a piece of our trophy system.",
         "copy": "From Neymar, to Faker, to Magnus Carlsen — EWC has many different esports disciplines, so everyone had the chance to enjoy a bit of soul crushing."
       },
       {
         "type": "gallery",
+        "slot": "2",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb870c9751a10062c25642_players%20hydraulic%202.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb870c7e961efd21072ac0_players%202.png",
@@ -300,11 +496,13 @@
       },
       {
         "type": "text",
+        "slot": "3",
         "title": "Not only a cool concept, but also a premium piece of design that everyone wanted to display on their trophy cabinet.",
         "copy": "Crafted by the legendary Thomas Lyte in London, the 3-part trophy quickly became iconic — and the eternal Totem where players could carve their names became a must-see when in Riyadh."
       },
       {
         "type": "gallery",
+        "slot": "3",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb8744d16aa57bc70de27c_TROPHY2.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69eb877d04a88a31a6da9c67_TROPHY%204.png",
@@ -317,9 +515,20 @@
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "BDn1PIIMGVA"
+        "embed": {
+          "id": null,
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FBDn1PIIMGVA%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBDn1PIIMGVA&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBDn1PIIMGVA%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       }
+    ],
+    "other_work": [
+      "spaten-fight-night",
+      "spaten-fight-night-ii"
     ]
   },
   {
@@ -327,22 +536,44 @@
     "name": "Chopp Brahma Delivery",
     "client": "Zé Delivery / AB InBev",
     "services": "Creative Direction",
-    "year": "2026",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a1c3c1a29b58e74fa832483_Brahma_10s_260515B.gif",
     "description": "When Zé Delivery started delivering Chopp Brahma, we made sure Brazil found out in the most spectacular way possible.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "1197034278"
-    },
-    "overview_title": "To announce that Zé Delivery now delivers draft beer, we sent a tower of chopps balanced on a motorcycle.",
-    "overview_copy": "Delivering Chopp Brahma was already a bold promise. We made the launch even bolder: a film that arrived right on the heels of a product placement in the last episode of Brazil’s biggest prime-time novela.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a1c3c1a29b58e74fa832483_Brahma_10s_260515B.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/6a1c3c1a29b58e74fa832483_Brahma_10s_260515B.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "1197033774"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1197034278%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F1197034278&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2163282273-b6fc72e32e838b457cb1c2e2589f6124717a251edfa86a3b9c6cf627366d28f9-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "To announce that Zé Delivery now delivers draft beer, we sent a tower of chopps balanced on a motorcycle.",
+        "copy": "Delivering Chopp Brahma was already a bold promise. We made the launch even bolder: a film that arrived right on the heels of a product placement in the last episode of Brazil’s biggest prime-time novela."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://player.vimeo.com/video/1197033774",
+          "padding": "55.319148936170215%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1197033774%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F1197033774&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2163281779-9050cfaea50e4dabc6c343be1051e0feceed35bf54a321e30da43ecd26a22ddb-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "520",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture"
+        }
       }
+    ],
+    "other_work": [
+      "microphone-of-truth",
+      "masters-of-discomfort"
     ]
   },
   {
@@ -350,23 +581,39 @@
     "name": "Green Definition",
     "client": "National Geographic",
     "services": "Copywriting",
-    "year": "2018",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784872020e178b4fa5338_GD.webp",
     "description": "National Geographic became the first TV channel that saves energy just by being watched — by turning half its pixels off on Earth Day.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "280651784"
-    },
-    "overview_title": "We turned National Geographic into a TV channel that saves energy just by being watched.",
-    "overview_copy": "To celebrate Earth Day in 2018, we developed a technology that could turn off half the pixels during the broadcast, with minimal loss in quality.\nIn partnership with Underwriters Laboratories, we identified that this simple initiative could reduce up to 50% of energy consumption in modern TV models.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784872020e178b4fa5338_GD.webp",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784872020e178b4fa5338_GD.webp",
     "blocks": [
       {
+        "type": "video",
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F280651784%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F280651784&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F714209906-0ec06ce90ab7a6ff2378959f1ad241ad276cd7a0f6f4759e032448f5652dd710-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "We turned National Geographic into a TV channel that saves energy just by being watched.",
+        "copy": "To celebrate Earth Day in 2018, we developed a technology that could turn off half the pixels during the broadcast, with minimal loss in quality.\nIn partnership with Underwriters Laboratories, we identified that this simple initiative could reduce up to 50% of energy consumption in modern TV models."
+      },
+      {
         "type": "gallery",
+        "slot": "1",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e78b92b59a84b406906b90_NatGeo---Green-Definition.webp"
         ]
       }
+    ],
+    "other_work": [
+      "from-zero-to-ze",
+      "skol-zero-zero"
     ]
   },
   {
@@ -374,22 +621,44 @@
     "name": "Masters of Discomfort",
     "client": "GORE-TEX",
     "services": "Copywriting",
-    "year": "2020",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e783d6da79e92b9f40abfe_masters.gif",
     "description": "GORE-TEX reframed its entire brand around discomfort — because comfort, scientifically, doesn't exist.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "535080666"
-    },
-    "overview_title": "Since every other apparel brand chooses to talk about comfort, we embraced discomfort.",
-    "overview_copy": "There's no such thing as \"comfort\". Studies show that there is only discomfort — and the lack of it. So the key to being a \"comfort\" specialist is to prove to consumers that GORE-TEX is, in fact, specialized in discomfort. And god, they are.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e783d6da79e92b9f40abfe_masters.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e783d6da79e92b9f40abfe_masters.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "535080771"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F535080666%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F535080666&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1107575368-4a7b38311d5e5d91f81ea4b42c80146d7d808b282a8dfc891df2252343769d12-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "Since every other apparel brand chooses to talk about comfort, we embraced discomfort.",
+        "copy": "There's no such thing as \"comfort\". Studies show that there is only discomfort — and the lack of it. So the key to being a \"comfort\" specialist is to prove to consumers that GORE-TEX is, in fact, specialized in discomfort. And god, they are."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/535080771",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F535080771%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F535080771&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1107573042-bc5af0dff90e1b65ebc47a4b3820b4e00345d19c2f78595d3406cc4795d8477c-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       }
+    ],
+    "other_work": [
+      "iem",
+      "microphone-of-truth"
     ]
   },
   {
@@ -397,24 +666,43 @@
     "name": "The New Tropical",
     "client": "Devassa / Heineken Group",
     "services": "Copywriting",
-    "year": "2019",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7846e2b354b23302eb4ec_devassa.gif",
     "description": "Devassa is brewed under German purity laws — but what makes it unique is 100% Brazilian.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "339597436"
-    },
-    "overview_title": "Devassa is a unique kind of beer: brewed under the German law of purity, but with a Tropical touch.",
-    "overview_copy": "Devassa believes that it is this Tropical touch that makes the difference; the transformational power of Tropical is the key to Brazilian creativity.\nWe celebrate the Northeast region in Brazil by showing this melting pot of creativity and tropicalness that was able to change the beer — and the whole country.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7846e2b354b23302eb4ec_devassa.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7846e2b354b23302eb4ec_devassa.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "359162728"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F339597436%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F339597436&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F787671296-fa94a7ea0db2ee80c45ca23cfa2901450a3814dfdd7a7a2c5baf0c16b54c2812-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "Devassa is a unique kind of beer: brewed under the German law of purity, but with a Tropical touch.",
+        "copy": "Devassa believes that it is this Tropical touch that makes the difference; the transformational power of Tropical is the key to Brazilian creativity.\nWe celebrate the Northeast region in Brazil by showing this melting pot of creativity and tropicalness that was able to change the beer — and the whole country."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://player.vimeo.com/video/359162728?autoplay=1&amp;amp;loop=1&amp;amp;title=0&amp;amp;byline=0&amp;amp;portrait=0",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F359162728%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F359162728%3Fautoplay%3D1%26amp%3Bloop%3D1%26amp%3Btitle%3D0%26amp%3Bbyline%3D0%26amp%3Bportrait%3D0&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F812979608-9634d80812486a84df6bdc024f75d70d86c135d9db50ab3ad21726c8cf8b834a-d_1280%3Fregion%3Dus&autoplay=1&type=text%2Fhtml&schema=vimeo",
+          "width": "1920",
+          "height": "1080",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "gallery",
+        "slot": "1",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ec14d7af07c0e50bf9b286_devassa.png",
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ec162fde013e818500e425_devassa2.png",
@@ -422,6 +710,10 @@
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ec183c0170d7f59bbe7380_devassa4.png"
         ]
       }
+    ],
+    "other_work": [
+      "ewc-trophy-system",
+      "ze-delivery-chopp-brahma"
     ]
   },
   {
@@ -429,53 +721,105 @@
     "name": "Intel Extreme Masters",
     "client": "ESL FACEIT Group",
     "services": "Concepting, Creative Strategy",
-    "year": "2022",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7842fce4df15343d9a56e_iem.gif",
     "description": "Two IEM events, two distinct creative concepts — built to make each Counter-Strike major feel unique to its city and its fans.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "836644241"
-    },
-    "overview_title": "Every single Counter-Strike event looked exactly the same. We wanted to make ours stand out.",
-    "overview_copy": "Every global CS:GO event has similar setups, the same talents, the same teams and the same players. Even for the most dedicated fan, it's really hard to tell them apart.\nSo, to make both IEM Katowice and IEM Rio feel unique and special, we developed customized concepts based on local and historical insights, highlighting the history of Katowice and the passion of Brazilian fans for Rio.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7842fce4df15343d9a56e_iem.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7842fce4df15343d9a56e_iem.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "836651967"
-      },
-      {
-        "type": "video",
-        "provider": "youtube",
-        "id": "VCJJcpQC0og"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F836644241%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F836644241&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1684650775-d44677cf476ec6dd435693adbdc70aca018c917e508dfdffc0b848772f83bb42-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "text",
+        "slot": "overview",
+        "title": "Every single Counter-Strike event looked exactly the same. We wanted to make ours stand out.",
+        "copy": "Every global CS:GO event has similar setups, the same talents, the same teams and the same players. Even for the most dedicated fan, it's really hard to tell them apart.\nSo, to make both IEM Katowice and IEM Rio feel unique and special, we developed customized concepts based on local and historical insights, highlighting the history of Katowice and the passion of Brazilian fans for Rio."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/836651967",
+          "padding": "42.5%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F836651967%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F836651967&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1684658785-c2a0a413ff1f404a38237884a7ba9251af227a0a9a6b56b2c47a043b6a1ddaa1-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "544",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://www.youtube.com/watch?v=VCJJcpQC0og",
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FVCJJcpQC0og%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DVCJJcpQC0og&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVCJJcpQC0og%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "1",
         "title": "If IEM RIO showed it was MADE OF MADNESS, IEM Katowice embraced the HALL OF HEROES concept.",
         "copy": "For Rio, the inspiration was the hysterical and passionate fans that would tear an arena down with screams and drums. For Katowice, the inspiration was the 14 years of history the tournament had already — and all the legends that went by and wrote their names in history."
       },
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "836656700"
+        "embed": {
+          "id": "https://vimeo.com/836656700?fl=tl&amp;fe=ec",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F836656700%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F836656700&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1684665268-d59f2a553269d44b8b9cc545b0e783dd5d80bd0434ce83cd3e6bda49b65033b3-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "720",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "gallery",
+        "slot": "2",
         "images": [
           "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69ec22a1d168387499522ce7_hall%20of%20heroes.png"
         ]
       },
       {
         "type": "video",
-        "provider": "youtube",
-        "id": "I15W9_L_Lpo"
+        "embed": {
+          "id": null,
+          "padding": "56.20608899297424%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FI15W9_L_Lpo%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DI15W9_L_Lpo&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FI15W9_L_Lpo%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+          "width": "854",
+          "height": "480",
+          "title": "YouTube embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       },
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "836656521"
+        "embed": {
+          "id": null,
+          "padding": "42.5%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F836656521%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F836656521&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1684665067-7db03981381346f26994ad78527377f4b2d0fbd21abf5b180a0ce32474b9c110-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "544",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       }
+    ],
+    "other_work": [
+      "from-zero-to-ze",
+      "microphone-of-truth"
     ]
   },
   {
@@ -483,22 +827,44 @@
     "name": "Food Fight",
     "client": "ENO / GlaxoSmithKline",
     "services": "Copywriting",
-    "year": "2016",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7836c2cebfb7028a0048b_eno.gif",
     "description": "When food doesn't sit well, it feels like a war. ENO proved it's the only way to make peace with your favorite dishes.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "188231609"
-    },
-    "overview_title": "When food doesn't sit well, it feels like a war. ENO proved it's the only way to make peace with your favorite dishes.",
-    "overview_copy": "I won't confirm nor deny that I spent an entire afternoon inside a roast chicken costume. A fun campaign that deviated from the demo stuff that the brand was used to air in Brazil.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7836c2cebfb7028a0048b_eno.gif",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7836c2cebfb7028a0048b_eno.gif",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "188231610"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F188231609%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F188231609&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F598235381-0172542821dddba21c0fd83d3706ba5c02179d26d5a7a1603244218696fa1d3c-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "When food doesn't sit well, it feels like a war. ENO proved it's the only way to make peace with your favorite dishes.",
+        "copy": "I won't confirm nor deny that I spent an entire afternoon inside a roast chicken costume. A fun campaign that deviated from the demo stuff that the brand was used to air in Brazil."
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": "https://vimeo.com/188231610",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F188231610%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F188231610&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F598235308-1746e6d81e21f0dc9375f49162d9d4310973631ad262359a952ed2bfc0cbd55a-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "720",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       }
+    ],
+    "other_work": [
+      "ze-delivery-chopp-brahma",
+      "spaten-fight-night-ii"
     ]
   },
   {
@@ -506,44 +872,89 @@
     "name": "Microphone of Truth",
     "client": "National Geographic",
     "services": "Copywriting",
-    "year": "2019",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784602864480207663603_mic.jpeg",
     "description": "In the era of fake news, National Geographic built a device that fact-checked lies the moment they left someone's mouth.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "334994296"
-    },
-    "overview_title": "In the era of fake news, NatGeo decided to factcheck directly at the source.",
-    "overview_copy": "We developed a device that could fact-check news the moment it left the mouth of the interviewee, before it had any time to create chaos and mayhem. The Microphone of Truth was made available for any NatGeo journalists in 2019.",
-    "blocks": []
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784602864480207663603_mic.jpeg",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e784602864480207663603_mic.jpeg",
+    "blocks": [
+      {
+        "type": "video",
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F334994296%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F334994296&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F781449957-0662358d36017aba2be48fdeacedb6f9dc65c5473734d86c9783423a2bbbc27b-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "In the era of fake news, NatGeo decided to factcheck directly at the source.",
+        "copy": "We developed a device that could fact-check news the moment it left the mouth of the interviewee, before it had any time to create chaos and mayhem. The Microphone of Truth was made available for any NatGeo journalists in 2019."
+      }
+    ],
+    "other_work": [
+      "fanta-flavors",
+      "spaten-fight-night"
+    ]
   },
   {
     "slug": "fanta-flavors",
     "name": "Fanta Flavors",
     "client": "Fanta / Coca-Cola",
     "services": "Copywriting",
-    "year": "2017",
-    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7839601caee21d78e86aa_guarana.png",
     "description": "Fanta is famous for exotic flavours. In 2017, it launched the most ordinary soda flavour in Brazil — and played it perfectly.",
-    "main_video": {
-      "type": "video",
-      "provider": "vimeo",
-      "id": "220852719"
-    },
-    "overview_title": "From launching Fanta Guaraná to creating a dance battle between Passion Fruit and Green Apple, I have all sorts of Fanta flavours to show.",
-    "overview_copy": "Between 2014 and 2017, Fanta was my main client at Ogilvy & Mather. There were a lot of campaigns and small activations, but these are the ones that I keep closer to my heart.",
+    "thumbnail": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7839601caee21d78e86aa_guarana.png",
+    "og_image": "https://cdn.prod.website-files.com/69e68f330be334599b655e5e/69e7839601caee21d78e86aa_guarana.png",
     "blocks": [
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "196818397"
+        "embed": {
+          "id": null,
+          "padding": "56.27659574468085%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F220852719%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F220852719&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F645965178-1d6509b29ec070500346e0da3606253fdf0d599d5142932b90550e3603b16d7a-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "940",
+          "height": "529",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "text",
+        "slot": "overview",
+        "title": "From launching Fanta Guaraná to creating a dance battle between Passion Fruit and Green Apple, I have all sorts of Fanta flavours to show.",
+        "copy": "Between 2014 and 2017, Fanta was my main client at Ogilvy & Mather. There were a lot of campaigns and small activations, but these are the ones that I keep closer to my heart."
       },
       {
         "type": "video",
-        "provider": "vimeo",
-        "id": "196823654"
+        "embed": {
+          "id": "https://vimeo.com/196818397?fl=tl&amp;fe=ec",
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F196818397%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F196818397&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F609405219-f2e15ab4f999c988b33538c28c344005e4e4933527f7f943b458bf46aae9a653-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "720",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
+      },
+      {
+        "type": "video",
+        "embed": {
+          "id": null,
+          "padding": "56.25%",
+          "src": "//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fplayer.vimeo.com%2Fvideo%2F196823654%3Fapp_id%3D122963&dntp=1&display_name=Vimeo&url=https%3A%2F%2Fvimeo.com%2F196823654&image=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F609411881-dc15de6d199efd4f03f94d09b9012a70a3003d94d68aa771272fe6c3f1dd0a11-d_1280%3Fregion%3Dus&type=text%2Fhtml&schema=vimeo",
+          "width": "1280",
+          "height": "720",
+          "title": "Vimeo embed",
+          "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture;"
+        }
       }
+    ],
+    "other_work": [
+      "from-zero-to-ze",
+      "spaten-fight-night-ii"
     ]
   }
 ]

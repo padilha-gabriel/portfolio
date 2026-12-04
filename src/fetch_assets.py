@@ -17,10 +17,12 @@ IMG_DIR = os.path.join(ROOT, "site", "assets", "img")
 
 def urls():
     found = set()
-    for name in ("site.json", "projects.json"):
-        text = open(os.path.join(ROOT, "src", name), encoding="utf-8").read()
-        for u in re.findall(r'"(https://[^"]+\.(?:avif|gif|png|jpe?g|webp|svg))"', text, re.I):
-            found.add(u)
+    text = open(os.path.join(ROOT, "src", "projects.json"), encoding="utf-8").read()
+    for u in re.findall(r'"(https://[^"]+\.(?:avif|gif|png|jpe?g|webp|svg))"', text, re.I):
+        found.add(u)
+    lst = os.path.join(ROOT, "src", "remote-images.txt")
+    if os.path.exists(lst):
+        found.update(line.strip() for line in open(lst) if line.strip())
     return sorted(found)
 
 
