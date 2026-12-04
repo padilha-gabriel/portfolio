@@ -108,8 +108,8 @@ def build_home():
     <img class="hero-logo" src="{img(SITE['images']['logo'], root)}" alt="{e(SITE['name'])}">
   </div>
 </header>
+{bg(SITE['images']['hero'], root)}
 <main class="work" id="work">
-  {bg(SITE['images']['hero'], root)}
   <div class="work-list">
 {items}
   </div>
