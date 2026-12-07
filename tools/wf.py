@@ -53,7 +53,7 @@ def localize(html, root):
     # og:image precisa de endereço absoluto
     html = re.sub(
         r'(<meta content=")(https://[^"]+)(" (?:property="og:image"|name="twitter:image")/>)',
-        lambda m: m.group(1) + "https://gabrielpadilha.com/assets/img/" + img_name(m.group(2)) + m.group(3),
+        lambda m: m.group(1) + "https://www.gabrielpadilha.com/assets/img/" + img_name(m.group(2)) + m.group(3),
         html,
     )
     html = CDN_RE.sub(lambda m: f"{root}assets/img/{img_name(m.group(0))}", html)

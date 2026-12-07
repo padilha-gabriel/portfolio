@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src")
 TPL = os.path.join(SRC, "templates")
 OUT = os.path.join(ROOT, "site")
-SITE_URL = "https://gabrielpadilha.com"
+SITE_URL = "https://www.gabrielpadilha.com"
 
 PROJECTS = json.load(open(os.path.join(SRC, "projects.json"), encoding="utf-8"))
 BY_SLUG = {p["slug"]: p for p in PROJECTS}
